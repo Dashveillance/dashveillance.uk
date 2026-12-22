@@ -203,7 +203,7 @@ html:has(.panel) body { padding-top: 0; }
 html:has(.panel) { scroll-padding-top: 0; }
 
 /* Brand assets page */
-@font-face { font-family: "Space Grotesk"; src: url("../fonts/SpaceGrotesk.ttf") format("truetype"); font-weight: 300 700; font-display: swap; }
+@font-face { font-family: "Space Grotesk"; src: url("../fonts/space-grotesk.woff2") format("woff2"); font-weight: 300 700; font-display: swap; }
 .doc.doc-wide { max-width: 1040px; }
 .doc-meta { font-size: .88rem; color: var(--bs-secondary-color); }
 .assets { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 1.25rem; margin: 1.5rem 0; }
@@ -231,3 +231,16 @@ html:has(.panel) { scroll-padding-top: 0; }
 .assets-square { grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 320px)); }
 .asset-view.flush { padding: 0; }
 .asset-view.flush img { max-height: none; display: block; }
+
+/* Brand typeface: Space Grotesk for headings, labels and text; headings in capitals. The terminal blocks stay monospace. */
+:root, [data-bs-theme] { --dv-font: "Space Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --bs-body-font-family: var(--dv-font); }
+body, h1, h2, h3, h4, h5, h6, .mono, .navbar, .btn, label, th, .badge, .nav-link, .kicker, .label-mono, .hero-pill, .step-num, .panel-title, .panel-note, .panel-steps li::before, .asset-info a, .status-note { font-family: var(--dv-font); }
+h1, h2, h3, .panel-title { text-transform: uppercase; font-weight: 700; letter-spacing: .03em; }
+h3 { letter-spacing: .06em; }
+.navbar .nav-link, .btn { letter-spacing: .02em; }
+.term, .term *, pre, code, .swatch-chip { font-family: var(--mx-mono); }
+.asset-info .asset-links { gap: .45rem; }
+.asset-links a + a::before { content: "/"; margin-right: .45rem; color: var(--bs-secondary-color); font-weight: 400; display: inline-block; text-decoration: none; }
+.type-weights { border: 1px solid var(--mx-line); border-radius: 10px; padding: 1rem 1.25rem; margin: 1.25rem 0; }
+.type-weights p { margin: .35rem 0; font-size: 1.15rem; color: var(--bs-body-color); }
+.tw-bold { font-weight: 700; text-transform: uppercase; letter-spacing: .03em; } .tw-medium { font-weight: 500; } .tw-regular { font-weight: 400; }
