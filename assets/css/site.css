@@ -227,3 +227,7 @@ html:has(.panel) { scroll-padding-top: 0; }
 .doc .table th { width: 42%; font-weight: 600; }
 .doc .table th, .doc .table td { padding: .8rem 1rem; font-size: .93rem; line-height: 1.6; }
 .doc .status-note:empty { display: none; }
+.asset-info .asset-links { display: flex; gap: .9rem; font-size: .88rem; }
+.assets-square { grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 320px)); }
+.asset-view.flush { padding: 0; }
+.asset-view.flush img { max-height: none; display: block; }
