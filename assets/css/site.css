@@ -201,3 +201,26 @@ html:has(.panel) .mx-footer { scroll-snap-align: end; }
 @media (prefers-reduced-motion: reduce) { html:has(.panel) { scroll-behavior: auto; } .panel-next { animation: none; } }
 html:has(.panel) body { padding-top: 0; }
 html:has(.panel) { scroll-padding-top: 0; }
+
+/* Brand assets page */
+@font-face { font-family: "Space Grotesk"; src: url("../fonts/SpaceGrotesk.ttf") format("truetype"); font-weight: 300 700; font-display: swap; }
+.doc.doc-wide { max-width: 1040px; }
+.doc-meta { font-size: .88rem; color: var(--bs-secondary-color); }
+.assets { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 1.25rem; margin: 1.5rem 0; }
+.assets-small { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.asset { border: 1px solid var(--mx-line); border-radius: 10px; overflow: hidden; background: var(--bs-body-bg); }
+.asset-view { display: flex; align-items: center; justify-content: center; padding: 2.5rem 1.75rem; min-height: 150px; }
+.asset-view img { max-width: 100%; max-height: 90px; width: 100%; }
+.assets-small .asset-view img { width: auto; height: 80px; }
+.asset-view.on-navy { background: #03153d; }
+.asset-view.on-white { background: #fff; }
+.asset-info { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .8rem 1rem; border-top: 1px solid var(--mx-line); font-size: .88rem; }
+.asset-info span { display: block; color: var(--bs-secondary-color); font-size: .8rem; }
+.asset-info a { font-family: var(--bs-font-monospace); font-weight: 700; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.swatch strong, .swatch span { display: block; font-size: .88rem; }
+.swatch span { color: var(--bs-secondary-color); font-size: .8rem; }
+.swatch-chip { height: 96px; border-radius: 10px; border: 1px solid var(--mx-line); display: flex; align-items: flex-end; padding: .6rem .75rem; font-family: var(--bs-font-monospace); font-size: .8rem; margin-bottom: .6rem; color: #fff; }
+.sw-navy { background: #03153d; } .sw-deep { background: #020e2b; } .sw-skydark { background: #2e8be6; }
+.sw-white { background: #fff; color: #03153d; } .sw-sky { background: #8ec9ff; color: #03153d; }
+.type-sample { font-family: "Space Grotesk", sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; font-size: clamp(1.6rem, 4vw, 2.6rem); line-height: 1.1; margin: 1.25rem 0; }
