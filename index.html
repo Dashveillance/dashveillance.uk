@@ -55,57 +55,58 @@
 
 <main id="main">
 
-  <header class="hero mx-grid-bg">
-    <div class="container">
-      <div class="row align-items-center g-5">
-        <div class="col-lg-6">
-          <p class="hero-pill mono"><span class="hero-pill-dot"></span> Coming to the United Kingdom &middot; live in Canada</p>
-          <h1 class="hero-title">One place.<br>One time.<br><span class="text-blue">Shared by consent.</span></h1>
-          <p class="hero-lead">
-            Dashveillance connects organisations looking into a specific incident with drivers whose dash cam may have recorded it.
-            Nothing is collected from anyone's camera. A driver chooses, request by request, whether to send a clip.
-          </p>
-          <div class="d-flex flex-wrap gap-3 mt-4">
-            <a class="btn btn-primary btn-lg" href="mailto:support@dashveillance.ca?subject=Dashveillance%20in%20UK">Ask about UK launch <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
-            <a class="btn btn-outline-light btn-lg" href="#how">See how it works</a>
-          </div>
-          <p class="hero-note mono">Dashveillance is live in Canada and is not yet open in the United Kingdom. <a href="https://dashveillance.ca/" rel="noopener">Visit the Canadian site</a>.</p>
-        </div>
-
-        <div class="col-lg-6">
-          <div class="term" role="img" aria-label="Example of a footage request: a place, a time window and a reward, followed by the steps a clip goes through before it is released.">
-            <div class="term-bar">
-              <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-              <span class="term-title">footage request &middot; DV-7K2M4Q</span>
-              <span class="term-tag">example</span>
-            </div>
-<pre class="term-body hero-term" aria-hidden="true"><span class="c-blue">$ </span><span class="c-hi">request</span> collision
-  place    High St &amp; Station Rd
-  window   08:05 <span class="c-dim">→</span> 08:35
-  reward   £120 <span class="c-dim">per accepted clip</span>
-
-<span class="c-ok">✓ </span>posted   <span class="c-dim">drivers match it on their phones</span>
-<span class="c-ok">✓ </span>clip in  <span class="c-dim">a driver chose to send one</span>
-<span class="c-ok">✓ </span>review   <span class="c-dim">watched by a person on our team</span>
-<span class="c-ok">✓ </span>release  <span class="c-dim">clip + evidence report · SHA-256</span></pre>
-          </div>
-        </div>
+  <section class="panel">
+    <video autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1" poster="assets/video/hero.jpg"><source src="assets/video/hero.mp4" type="video/mp4"></video>
+    <div class="panel-body">
+      <p class="hero-pill mono"><span class="hero-pill-dot"></span> Coming to the United Kingdom &middot; live in Canada</p>
+      <h1 class="panel-title">Someone's dash cam saw it.</h1>
+      <p class="panel-lede">
+        Verified organisations ask for video of one place and one time. Drivers who were nearby choose whether to send
+        their clip, and are paid when it is accepted. Nothing is collected from anyone's camera.
+      </p>
+      <div class="d-flex flex-wrap gap-3">
+        <a class="btn btn-primary btn-lg" href="mailto:support@dashveillance.ca?subject=Dashveillance%20in%20UK">Ask about UK launch <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-panel btn-lg" href="#how">See how it works</a>
       </div>
-
-      <ul class="provider-row list-unstyled" aria-label="Built for">
-        <li class="label-mono">built for</li>
-        <li><i class="bi bi-shield-check" aria-hidden="true"></i> Insurers</li>
-        <li><i class="bi bi-person-badge" aria-hidden="true"></i> Police forces</li>
-        <li><i class="bi bi-building" aria-hidden="true"></i> Councils</li>
-        <li><i class="bi bi-car-front" aria-hidden="true"></i> Drivers with a dash cam</li>
-      </ul>
+      <p class="panel-note mono">Dashveillance is live in Canada and is not yet open in the United Kingdom. <a href="https://dashveillance.ca/" rel="noopener">Visit the Canadian site</a>.</p>
     </div>
-  </header>
+    <a class="panel-next" href="#organisations" aria-label="Go to the section for organisations"><i class="bi bi-chevron-down" aria-hidden="true"></i></a>
+  </section>
 
-  <section class="section" id="organisations">
+  <section class="panel" id="organisations">
+    <video autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1" poster="assets/video/organisations.jpg"><source src="assets/video/organisations.mp4" type="video/mp4"></video>
+    <div class="panel-body">
+      <span class="kicker">for insurers, police forces and councils</span>
+      <h2 class="panel-title">One place. One time. The footage.</h2>
+      <ol class="panel-steps">
+        <li>Register and have your organisation verified.</li>
+        <li>Mark where and when the incident happened and set a reward.</li>
+        <li>Drivers who were there upload their original recording.</li>
+        <li>We review each clip. You download the ones that show the incident, with a fingerprint proving the file is unchanged.</li>
+      </ol>
+    </div>
+    <a class="panel-next" href="#drivers" aria-label="Go to the drivers section"><i class="bi bi-chevron-down" aria-hidden="true"></i></a>
+  </section>
+
+  <section class="panel" id="drivers">
+    <video autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1" poster="assets/video/drivers.jpg"><source src="assets/video/drivers.mp4" type="video/mp4"></video>
+    <div class="panel-body">
+      <span class="kicker">for drivers</span>
+      <h2 class="panel-title">Your camera. Your call.</h2>
+      <ol class="panel-steps">
+        <li>Create a free account.</li>
+        <li>Look through open requests for places you drove past.</li>
+        <li>Upload the clip from your dash cam's memory card.</li>
+        <li>If it is accepted, you are paid the reward shown on the request.</li>
+      </ol>
+    </div>
+    <a class="panel-next" href="#features" aria-label="Go to the next section"><i class="bi bi-chevron-down" aria-hidden="true"></i></a>
+  </section>
+
+  <section class="section" id="features">
     <div class="container">
       <div class="section-head">
-        <span class="kicker">for organisations</span>
+        <span class="kicker">what organisations get</span>
         <h2>Ask for the footage you need, and nothing more.</h2>
         <p>A request names one place and one time window. Drivers who were there decide whether to help. You receive only clips a person has reviewed.</p>
       </div>
@@ -203,11 +204,11 @@
     </div>
   </section>
 
-  <section class="section" id="drivers">
+  <section class="section">
     <div class="container">
       <div class="row g-5 align-items-center">
         <div class="col-lg-5">
-          <span class="kicker">for drivers</span>
+          <span class="kicker">privacy for drivers</span>
           <h2>Your dash cam. Your decision, every time.</h2>
           <p class="text-muted">The driver app counts your trips and shows you requests for places you drove past. It never touches your camera, and it never sends your route.</p>
           <a class="btn btn-outline-light mt-2" href="#faq">Questions drivers ask <i class="bi bi-arrow-right-short" aria-hidden="true"></i></a>

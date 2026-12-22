@@ -41,4 +41,9 @@
       });
     });
   }
+
+  // People who ask their device for less motion get the still frame instead of moving video.
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('.panel video').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); });
+  }
 })();
