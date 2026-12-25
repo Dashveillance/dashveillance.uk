@@ -253,3 +253,6 @@ h3 { letter-spacing: .06em; }
 .coverage-legend span:first-child { margin-right: .3rem; }
 .coverage-legend span:last-child { margin-left: .3rem; }
 .heat-1 { background: #ffd166; } .heat-2 { background: #fca03d; } .heat-3 { background: #f3722c; } .heat-4 { background: #d7263d; } .heat-5 { background: #8f0e2e; }
+.mx-footer .social { display: flex; gap: .5rem; margin: 1.1rem 0 0; }
+.mx-footer .social a { display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; border: 1px solid var(--mx-line); border-radius: 8px; font-size: 1.1rem; }
+.mx-footer .social a:hover, .mx-footer .social a:focus-visible { border-color: var(--bs-primary); color: var(--bs-primary); }
