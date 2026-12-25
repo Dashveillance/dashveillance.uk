@@ -46,4 +46,23 @@
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     document.querySelectorAll('.panel video').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); });
   }
+
+  // Help centre: the drivers / requesters switch. Drivers is the default; #requesters in the address opens the other.
+  var help = document.querySelector('.help[data-aud]');
+  if (help) {
+    var showAud = function (aud) {
+      help.setAttribute('data-aud', aud);
+      help.querySelectorAll('[data-aud-btn]').forEach(function (b) {
+        b.setAttribute('aria-pressed', b.getAttribute('data-aud-btn') === aud ? 'true' : 'false');
+      });
+    };
+    help.querySelectorAll('[data-aud-btn]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var aud = b.getAttribute('data-aud-btn');
+        showAud(aud);
+        if (history.replaceState) history.replaceState(null, '', aud === 'requesters' ? '#requesters' : location.pathname);
+      });
+    });
+    if (location.hash === '#requesters') showAud('requesters');
+  }
 })();
