@@ -275,3 +275,4 @@ h3 { letter-spacing: .06em; }
 .help-article code { font-family: var(--mx-mono); font-size: .88em; }
 .help-more { border-top: 1px solid var(--mx-line); margin-top: 3rem; }
 .doc .help-more h2 { font-size: 1.05rem; }
+.mx-footer .social img { width: 20px; height: 20px; display: block; }
